@@ -35,8 +35,13 @@
                       </Group>
                       <EmptySpace max="32767" attributes="0"/>
                       <Group type="103" groupAlignment="0" max="-2" attributes="0">
+<<<<<<< HEAD
                           <Component id="jTxtlApelido" alignment="0" min="-2" max="-2" attributes="0"/>
                           <Component id="jTxtCpf" alignment="0" min="-2" max="-2" attributes="0"/>
+=======
+                          <Component id="jLblApelido" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="jLblCpf" alignment="0" min="-2" max="-2" attributes="0"/>
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                           <Component id="jTxtApelido" alignment="0" pref="181" max="32767" attributes="0"/>
                           <Component id="jFmtCpf" alignment="0" max="32767" attributes="0"/>
                       </Group>
@@ -44,11 +49,19 @@
                   <Group type="102" alignment="0" attributes="0">
                       <Group type="103" groupAlignment="0" attributes="0">
                           <Component id="jTxtData_nascimento" min="-2" pref="155" max="-2" attributes="0"/>
+<<<<<<< HEAD
                           <Component id="jFmtDataNascimento" min="-2" max="-2" attributes="0"/>
                           <Group type="102" alignment="0" attributes="0">
                               <EmptySpace min="6" pref="6" max="-2" attributes="0"/>
                               <Group type="103" groupAlignment="0" attributes="0">
                                   <Component id="jChbAtivo" min="-2" max="-2" attributes="0"/>
+=======
+                          <Component id="jLblData_nascimento" min="-2" max="-2" attributes="0"/>
+                          <Group type="102" alignment="0" attributes="0">
+                              <EmptySpace min="6" pref="6" max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Component id="jLblAtivo" min="-2" max="-2" attributes="0"/>
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                                   <Component id="jCboAtivo" min="-2" max="-2" attributes="0"/>
                               </Group>
                           </Group>
@@ -58,7 +71,11 @@
                           <Component id="jPwdSenha" max="32767" attributes="0"/>
                           <Group type="102" attributes="0">
                               <Group type="103" groupAlignment="0" attributes="0">
+<<<<<<< HEAD
                                   <Component id="jPwfSenha" min="-2" max="-2" attributes="0"/>
+=======
+                                  <Component id="jLblSenhas" min="-2" max="-2" attributes="0"/>
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                                   <Component id="jCboNivel" min="-2" max="-2" attributes="0"/>
                               </Group>
                               <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
@@ -109,28 +126,48 @@
                       </Group>
                   </Group>
                   <Group type="102" alignment="0" attributes="0">
+<<<<<<< HEAD
                       <Component id="jTxtlApelido" min="-2" max="-2" attributes="0"/>
                       <EmptySpace max="-2" attributes="0"/>
                       <Component id="jTxtApelido" min="-2" max="-2" attributes="0"/>
                       <EmptySpace type="unrelated" max="-2" attributes="0"/>
                       <Component id="jTxtCpf" min="-2" max="-2" attributes="0"/>
+=======
+                      <Component id="jLblApelido" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace max="-2" attributes="0"/>
+                      <Component id="jTxtApelido" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                      <Component id="jLblCpf" min="-2" max="-2" attributes="0"/>
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                   </Group>
               </Group>
               <EmptySpace type="separate" max="-2" attributes="0"/>
               <Group type="103" groupAlignment="0" max="-2" attributes="0">
                   <Group type="102" attributes="0">
+<<<<<<< HEAD
                       <Component id="jPwfSenha" min="-2" max="-2" attributes="0"/>
+=======
+                      <Component id="jLblSenhas" min="-2" max="-2" attributes="0"/>
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                       <EmptySpace max="-2" attributes="0"/>
                       <Component id="jPwdSenha" min="-2" max="-2" attributes="0"/>
                       <EmptySpace max="32767" attributes="0"/>
                       <Component id="jCboNivel" min="-2" max="-2" attributes="0"/>
                   </Group>
                   <Group type="102" attributes="0">
+<<<<<<< HEAD
                       <Component id="jFmtDataNascimento" min="-2" max="-2" attributes="0"/>
                       <EmptySpace max="-2" attributes="0"/>
                       <Component id="jTxtData_nascimento" min="-2" max="-2" attributes="0"/>
                       <EmptySpace type="separate" max="-2" attributes="0"/>
                       <Component id="jChbAtivo" min="-2" max="-2" attributes="0"/>
+=======
+                      <Component id="jLblData_nascimento" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace max="-2" attributes="0"/>
+                      <Component id="jTxtData_nascimento" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <Component id="jLblAtivo" min="-2" max="-2" attributes="0"/>
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                       <EmptySpace max="-2" attributes="0"/>
                       <Component id="jCboAtivo" min="-2" max="-2" attributes="0"/>
                   </Group>
@@ -175,7 +212,11 @@
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jTxtNomeActionPerformed"/>
       </Events>
     </Component>
+<<<<<<< HEAD
     <Component class="javax.swing.JLabel" name="jTxtlApelido">
+=======
+    <Component class="javax.swing.JLabel" name="jLblApelido">
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
       <Properties>
         <Property name="text" type="java.lang.String" value="Apelido"/>
       </Properties>
@@ -185,12 +226,20 @@
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jTxtApelidoActionPerformed"/>
       </Events>
     </Component>
+<<<<<<< HEAD
     <Component class="javax.swing.JLabel" name="jTxtCpf">
+=======
+    <Component class="javax.swing.JLabel" name="jLblCpf">
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
       <Properties>
         <Property name="text" type="java.lang.String" value="CPF"/>
       </Properties>
     </Component>
+<<<<<<< HEAD
     <Component class="javax.swing.JLabel" name="jFmtDataNascimento">
+=======
+    <Component class="javax.swing.JLabel" name="jLblData_nascimento">
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
       <Properties>
         <Property name="text" type="java.lang.String" value="Data de Nascimento"/>
       </Properties>
@@ -200,12 +249,20 @@
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jTxtData_nascimentoActionPerformed"/>
       </Events>
     </Component>
+<<<<<<< HEAD
     <Component class="javax.swing.JLabel" name="jPwfSenha">
+=======
+    <Component class="javax.swing.JLabel" name="jLblSenhas">
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
       <Properties>
         <Property name="text" type="java.lang.String" value="Senha"/>
       </Properties>
     </Component>
+<<<<<<< HEAD
     <Component class="javax.swing.JLabel" name="jChbAtivo">
+=======
+    <Component class="javax.swing.JLabel" name="jLblAtivo">
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
       <Properties>
         <Property name="text" type="java.lang.String" value="Ativo"/>
       </Properties>

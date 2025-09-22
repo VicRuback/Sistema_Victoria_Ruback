@@ -51,9 +51,15 @@
                               <EmptySpace min="6" pref="6" max="-2" attributes="0"/>
                               <Component id="jCboAtivo" min="-2" max="-2" attributes="0"/>
                           </Group>
+<<<<<<< HEAD
                           <Component id="jChbAtivo" alignment="0" min="-2" max="-2" attributes="0"/>
                           <Component id="jTxtData_nascimento" alignment="0" min="-2" pref="155" max="-2" attributes="0"/>
                           <Component id="jFmtDataNascimento" alignment="0" min="-2" max="-2" attributes="0"/>
+=======
+                          <Component id="jLblAtivo" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="jTxtData_nascimento" alignment="0" min="-2" pref="155" max="-2" attributes="0"/>
+                          <Component id="jLblData_nascimento" alignment="0" min="-2" max="-2" attributes="0"/>
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                       </Group>
                       <EmptySpace min="-2" pref="52" max="-2" attributes="0"/>
                       <Group type="103" groupAlignment="0" attributes="0">
@@ -121,11 +127,19 @@
               <EmptySpace type="separate" max="-2" attributes="0"/>
               <Group type="103" groupAlignment="0" attributes="0">
                   <Group type="102" attributes="0">
+<<<<<<< HEAD
                       <Component id="jFmtDataNascimento" min="-2" max="-2" attributes="0"/>
                       <EmptySpace max="-2" attributes="0"/>
                       <Component id="jTxtData_nascimento" min="-2" max="-2" attributes="0"/>
                       <EmptySpace type="separate" max="-2" attributes="0"/>
                       <Component id="jChbAtivo" min="-2" max="-2" attributes="0"/>
+=======
+                      <Component id="jLblData_nascimento" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace max="-2" attributes="0"/>
+                      <Component id="jTxtData_nascimento" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <Component id="jLblAtivo" min="-2" max="-2" attributes="0"/>
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                       <EmptySpace max="-2" attributes="0"/>
                       <Component id="jCboAtivo" min="-2" max="-2" attributes="0"/>
                   </Group>
@@ -195,7 +209,11 @@
         <Property name="text" type="java.lang.String" value="Nome"/>
       </Properties>
     </Component>
+<<<<<<< HEAD
     <Component class="javax.swing.JLabel" name="jChbAtivo">
+=======
+    <Component class="javax.swing.JLabel" name="jLblAtivo">
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
       <Properties>
         <Property name="text" type="java.lang.String" value="Ativo"/>
       </Properties>
@@ -274,7 +292,11 @@
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jBtnConfirmarActionPerformed"/>
       </Events>
     </Component>
+<<<<<<< HEAD
     <Component class="javax.swing.JLabel" name="jFmtDataNascimento">
+=======
+    <Component class="javax.swing.JLabel" name="jLblData_nascimento">
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
       <Properties>
         <Property name="text" type="java.lang.String" value="Data de Nascimento"/>
       </Properties>

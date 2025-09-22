@@ -1,6 +1,10 @@
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+<<<<<<< HEAD
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JDialog.java to edit this template
+=======
+ * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
  */
 package view;
 
@@ -10,6 +14,7 @@ import tools.Util;
  *
  * @author admin
  */
+<<<<<<< HEAD
 public class JDlgBolsas extends javax.swing.JDialog {
 
    /**
@@ -27,6 +32,15 @@ public class JDlgBolsas extends javax.swing.JDialog {
         Util.habilitar(false, jTxtCodigo, jTxtNome, jTxtPreco, jTxtDescricao, jTxtCategoria,
                 jTxtColoracao, jCboColecao, jTxtColoracao,
                 jBtnConfirmar, jBtnCancelar);
+=======
+public class jDlgBolsas extends javax.swing.JFrame {
+
+   /**
+     * Creates new form jDlgClientes
+     */
+    public jDlgBolsas() {
+        initComponents();
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
     }
 
     /**
@@ -38,6 +52,7 @@ public class JDlgBolsas extends javax.swing.JDialog {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+<<<<<<< HEAD
         jLblcodigo = new javax.swing.JLabel();
         jTxtCodigo = new javax.swing.JTextField();
         jLblNome = new javax.swing.JLabel();
@@ -98,23 +113,101 @@ public class JDlgBolsas extends javax.swing.JDialog {
 
         jLblPreco.setText("Preço");
 
+=======
+        jLblPreco = new javax.swing.JLabel();
+        jBtnPesquisar = new javax.swing.JButton();
+        jTxtPreco = new javax.swing.JTextField();
+        jLblColoracao1 = new javax.swing.JLabel();
+        jLblColoracao = new javax.swing.JLabel();
+        jCobColecao = new javax.swing.JComboBox<>();
+        jLblcodigo = new javax.swing.JLabel();
+        jTxtColoracao = new javax.swing.JTextField();
+        jTxtCodigo = new javax.swing.JTextField();
+        jLblAtivo = new javax.swing.JLabel();
+        jLblNome = new javax.swing.JLabel();
+        jCboAtivo = new javax.swing.JCheckBox();
+        jTxtNome = new javax.swing.JTextField();
+        jBtnInclui = new javax.swing.JButton();
+        jLblDescricao = new javax.swing.JLabel();
+        jBtnExcluir = new javax.swing.JButton();
+        jTxtDescricao = new javax.swing.JTextField();
+        jBtnAlterar = new javax.swing.JButton();
+        jLblCategoria = new javax.swing.JLabel();
+        jBtnConfirmar = new javax.swing.JButton();
+        jTxtCategoria = new javax.swing.JTextField();
+        jBtnCancelar = new javax.swing.JButton();
+
+        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+
+        jLblPreco.setText("Preço");
+
+        jBtnPesquisar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/pesquisar.png"))); // NOI18N
+        jBtnPesquisar.setText("Pesquisar");
+        jBtnPesquisar.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jBtnPesquisarActionPerformed(evt);
+            }
+        });
+
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
         jTxtPreco.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jTxtPrecoActionPerformed(evt);
             }
         });
 
+<<<<<<< HEAD
         jLblColoracao.setText("Coloração");
 
+=======
+        jLblColoracao1.setText("Coleção");
+
+        jLblColoracao.setText("Coloração");
+
+        jCobColecao.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Verão", "Outono", "Inverno", "Primavera" }));
+
+        jLblcodigo.setText("Código");
+
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
         jTxtColoracao.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jTxtColoracaoActionPerformed(evt);
             }
         });
 
+<<<<<<< HEAD
         jLblAtivo.setText("Ativo");
 
         jChbAtivo.setText("sim");
+=======
+        jTxtCodigo.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jTxtCodigoActionPerformed(evt);
+            }
+        });
+
+        jLblAtivo.setText("Ativo");
+
+        jLblNome.setText("Nome");
+
+        jCboAtivo.setText("sim");
+
+        jTxtNome.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jTxtNomeActionPerformed(evt);
+            }
+        });
+
+        jBtnInclui.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/incluir.png"))); // NOI18N
+        jBtnInclui.setText("Incluir");
+        jBtnInclui.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jBtnIncluiActionPerformed(evt);
+            }
+        });
+
+        jLblDescricao.setText("Descrição");
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
 
         jBtnExcluir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/Excluir.png"))); // NOI18N
         jBtnExcluir.setText("Excluir");
@@ -124,6 +217,15 @@ public class JDlgBolsas extends javax.swing.JDialog {
             }
         });
 
+<<<<<<< HEAD
+=======
+        jTxtDescricao.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jTxtDescricaoActionPerformed(evt);
+            }
+        });
+
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
         jBtnAlterar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/alterar.png"))); // NOI18N
         jBtnAlterar.setText("Alterar");
         jBtnAlterar.addActionListener(new java.awt.event.ActionListener() {
@@ -132,6 +234,11 @@ public class JDlgBolsas extends javax.swing.JDialog {
             }
         });
 
+<<<<<<< HEAD
+=======
+        jLblCategoria.setText("Categoria");
+
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
         jBtnConfirmar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/ok.png"))); // NOI18N
         jBtnConfirmar.setText("Confirmar");
         jBtnConfirmar.addActionListener(new java.awt.event.ActionListener() {
@@ -140,6 +247,15 @@ public class JDlgBolsas extends javax.swing.JDialog {
             }
         });
 
+<<<<<<< HEAD
+=======
+        jTxtCategoria.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jTxtCategoriaActionPerformed(evt);
+            }
+        });
+
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
         jBtnCancelar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/cancelar.png"))); // NOI18N
         jBtnCancelar.setText("Cancelar");
         jBtnCancelar.addActionListener(new java.awt.event.ActionListener() {
@@ -148,6 +264,7 @@ public class JDlgBolsas extends javax.swing.JDialog {
             }
         });
 
+<<<<<<< HEAD
         jBtnPesquisar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/pesquisar.png"))); // NOI18N
         jBtnPesquisar.setText("Pesquisar");
         jBtnPesquisar.addActionListener(new java.awt.event.ActionListener() {
@@ -185,6 +302,8 @@ public class JDlgBolsas extends javax.swing.JDialog {
                 .addContainerGap())
         );
 
+=======
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
@@ -217,7 +336,11 @@ public class JDlgBolsas extends javax.swing.JDialog {
                                     .addComponent(jTxtColoracao)
                                     .addGroup(layout.createSequentialGroup()
                                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+<<<<<<< HEAD
                                             .addComponent(jCboColecao, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+=======
+                                            .addComponent(jCobColecao, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                                             .addGroup(layout.createSequentialGroup()
                                                 .addGap(6, 6, 6)
                                                 .addComponent(jLblColoracao1))
@@ -231,7 +354,11 @@ public class JDlgBolsas extends javax.swing.JDialog {
                                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                                     .addGroup(layout.createSequentialGroup()
                                         .addGap(29, 29, 29)
+<<<<<<< HEAD
                                         .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+=======
+                                        .addComponent(jBtnInclui)
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                                         .addComponent(jBtnExcluir, javax.swing.GroupLayout.PREFERRED_SIZE, 99, javax.swing.GroupLayout.PREFERRED_SIZE)
                                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
@@ -244,8 +371,13 @@ public class JDlgBolsas extends javax.swing.JDialog {
                                         .addComponent(jBtnPesquisar))))
                             .addGroup(layout.createSequentialGroup()
                                 .addGap(6, 6, 6)
+<<<<<<< HEAD
                                 .addComponent(jChbAtivo)))
                         .addGap(0, 44, Short.MAX_VALUE))))
+=======
+                                .addComponent(jCboAtivo)))
+                        .addGap(0, 43, Short.MAX_VALUE))))
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -284,6 +416,7 @@ public class JDlgBolsas extends javax.swing.JDialog {
                         .addComponent(jLblAtivo)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+<<<<<<< HEAD
                             .addComponent(jChbAtivo)
                             .addComponent(jCboColecao, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
@@ -292,6 +425,15 @@ public class JDlgBolsas extends javax.swing.JDialog {
                         .addComponent(jBtnExcluir)
                         .addComponent(jBtnAlterar))
                     .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+=======
+                            .addComponent(jCboAtivo)
+                            .addComponent(jCobColecao, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jBtnInclui)
+                    .addComponent(jBtnExcluir)
+                    .addComponent(jBtnAlterar))
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                 .addGap(18, 18, 18)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(jBtnConfirmar, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 29, javax.swing.GroupLayout.PREFERRED_SIZE)
@@ -304,6 +446,7 @@ public class JDlgBolsas extends javax.swing.JDialog {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+<<<<<<< HEAD
     private void jTxtCodigoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtCodigoActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_jTxtCodigoActionPerformed
@@ -319,6 +462,14 @@ public class JDlgBolsas extends javax.swing.JDialog {
     private void jTxtCategoriaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtCategoriaActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_jTxtCategoriaActionPerformed
+=======
+    private void jBtnPesquisarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnPesquisarActionPerformed
+        // TODO add your handling code here:
+               Util.mensagem("Não implementado");
+
+        
+    }//GEN-LAST:event_jBtnPesquisarActionPerformed
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
 
     private void jTxtPrecoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtPrecoActionPerformed
         // TODO add your handling code here:
@@ -328,6 +479,7 @@ public class JDlgBolsas extends javax.swing.JDialog {
         // TODO add your handling code here:
     }//GEN-LAST:event_jTxtColoracaoActionPerformed
 
+<<<<<<< HEAD
     private void jBtnIncluiActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnIncluiActionPerformed
         // TODO add your handling code here:
          Util.habilitar(true, jTxtCodigo, jTxtNome, jTxtPreco, jTxtDescricao, jTxtCategoria,
@@ -336,10 +488,26 @@ public class JDlgBolsas extends javax.swing.JDialog {
         Util.habilitar(false, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
         Util.Limpar(jTxtCodigo, jTxtNome, jTxtPreco, jTxtDescricao, jTxtCategoria,
                 jTxtColoracao, jCboColecao, jChbAtivo);
+=======
+    private void jTxtCodigoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtCodigoActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_jTxtCodigoActionPerformed
+
+    private void jTxtNomeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtNomeActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_jTxtNomeActionPerformed
+
+    private void jBtnIncluiActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnIncluiActionPerformed
+        // TODO add your handling code here:
+        Util.habilitar(true, jTxtNome, jTxtCodigo, jTxtDescricao, jBtnConfirmar, jBtnCancelar);
+    Util.habilitar(false, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
+    Util.Limpar(jTxtNome, jTxtCodigo, jTxtDescricao);
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
     }//GEN-LAST:event_jBtnIncluiActionPerformed
 
     private void jBtnExcluirActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnExcluirActionPerformed
         // TODO add your handling code here:
+<<<<<<< HEAD
         Util.perguntar("Deseja excluir o registro?");
         
         Util.Limpar(jTxtCodigo, jTxtNome, jTxtPreco, jTxtDescricao, 
@@ -354,10 +522,25 @@ public class JDlgBolsas extends javax.swing.JDialog {
                 jTxtColoracao, jCboColecao, jChbAtivo,
                 jBtnConfirmar, jBtnCancelar);
         Util.habilitar(true, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
+=======
+         Util.perguntar("Deseja excluir o registro?");
+         
+    }//GEN-LAST:event_jBtnExcluirActionPerformed
+
+    private void jTxtDescricaoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtDescricaoActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_jTxtDescricaoActionPerformed
+
+    private void jBtnAlterarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnAlterarActionPerformed
+        // TODO add your handling code here:
+        Util.habilitar(true, jTxtNome, jTxtCodigo, jTxtDescricao, jBtnConfirmar, jBtnCancelar);
+        Util.habilitar(false, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
     }//GEN-LAST:event_jBtnAlterarActionPerformed
 
     private void jBtnConfirmarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnConfirmarActionPerformed
         // TODO add your handling code here:
+<<<<<<< HEAD
         Util.mensagem("Registro confirmado!");
     Util.habilitar(false, jTxtCodigo, jTxtNome, jTxtPreco, jTxtDescricao, jTxtCategoria,
                 jTxtColoracao, jCboColecao, jChbAtivo,
@@ -383,14 +566,64 @@ public class JDlgBolsas extends javax.swing.JDialog {
         
          
     }//GEN-LAST:event_jBtnPesquisarActionPerformed
+=======
+         Util.mensagem("Registro confirmado!");
+    Util.habilitar(false, jTxtNome, jTxtCodigo, jTxtDescricao, jBtnConfirmar, jBtnCancelar);
+    Util.habilitar(true, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
+    
+    }//GEN-LAST:event_jBtnConfirmarActionPerformed
+
+    private void jTxtCategoriaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtCategoriaActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_jTxtCategoriaActionPerformed
+
+    private void jBtnCancelarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnCancelarActionPerformed
+        // TODO add your handling code here:
+         Util.habilitar(false, jTxtNome, jTxtCodigo, jTxtDescricao, jBtnConfirmar, jBtnCancelar);
+    Util.habilitar(true, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
+
+       
+    }//GEN-LAST:event_jBtnCancelarActionPerformed
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
 
     /**
      * @param args the command line arguments
      */
     public static void main(String args[]) {
+<<<<<<< HEAD
         java.awt.EventQueue.invokeLater(() -> {
             JDlgBolsas dialog = new JDlgBolsas(new javax.swing.JFrame(), true);
             dialog.setVisible(true);
+=======
+        /* Set the Nimbus look and feel */
+        //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
+        /* If Nimbus (introduced in Java SE 6) is not available, stay with the default look and feel.
+         * For details see http://download.oracle.com/javase/tutorial/uiswing/lookandfeel/plaf.html 
+         */
+        try {
+            for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
+                if ("Nimbus".equals(info.getName())) {
+                    javax.swing.UIManager.setLookAndFeel(info.getClassName());
+                    break;
+                }
+            }
+        } catch (ClassNotFoundException ex) {
+            java.util.logging.Logger.getLogger(jDlgClientes.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (InstantiationException ex) {
+            java.util.logging.Logger.getLogger(jDlgClientes.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (IllegalAccessException ex) {
+            java.util.logging.Logger.getLogger(jDlgClientes.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (javax.swing.UnsupportedLookAndFeelException ex) {
+            java.util.logging.Logger.getLogger(jDlgClientes.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        }
+        //</editor-fold>
+
+        /* Create and display the form */
+        java.awt.EventQueue.invokeLater(new Runnable() {
+            public void run() {
+                new jDlgClientes().setVisible(true);
+            }
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
         });
     }
 
@@ -401,8 +634,13 @@ public class JDlgBolsas extends javax.swing.JDialog {
     private javax.swing.JButton jBtnExcluir;
     private javax.swing.JButton jBtnInclui;
     private javax.swing.JButton jBtnPesquisar;
+<<<<<<< HEAD
     private javax.swing.JComboBox<String> jCboColecao;
     private javax.swing.JCheckBox jChbAtivo;
+=======
+    private javax.swing.JCheckBox jCboAtivo;
+    private javax.swing.JComboBox<String> jCobColecao;
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
     private javax.swing.JLabel jLblAtivo;
     private javax.swing.JLabel jLblCategoria;
     private javax.swing.JLabel jLblColoracao;
@@ -411,7 +649,10 @@ public class JDlgBolsas extends javax.swing.JDialog {
     private javax.swing.JLabel jLblNome;
     private javax.swing.JLabel jLblPreco;
     private javax.swing.JLabel jLblcodigo;
+<<<<<<< HEAD
     private javax.swing.JPanel jPanel1;
+=======
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
     private javax.swing.JTextField jTxtCategoria;
     private javax.swing.JTextField jTxtCodigo;
     private javax.swing.JTextField jTxtColoracao;
@@ -419,5 +660,8 @@ public class JDlgBolsas extends javax.swing.JDialog {
     private javax.swing.JTextField jTxtNome;
     private javax.swing.JTextField jTxtPreco;
     // End of variables declaration//GEN-END:variables
+<<<<<<< HEAD
 
+=======
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
 }

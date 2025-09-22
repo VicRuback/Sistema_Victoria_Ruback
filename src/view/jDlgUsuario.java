@@ -4,14 +4,18 @@
  */
 package view;
 
+<<<<<<< HEAD
 import tools.Util;
 
+=======
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
 
 
 /**
  *
  * @author admin
  */
+<<<<<<< HEAD
 public class JDlgUsuario extends javax.swing.JDialog {
 
     /**
@@ -31,6 +35,16 @@ public class JDlgUsuario extends javax.swing.JDialog {
 
     }
     
+=======
+public class jDlgUsuario extends javax.swing.JDialog {
+
+    /**
+     * Creates new form jDlgUsuario
+     */
+    public jDlgUsuario() {
+        initComponents();
+    }
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
 
     /**
      * This method is called from within the constructor to initialize the form.
@@ -45,6 +59,7 @@ public class JDlgUsuario extends javax.swing.JDialog {
         jTxtCodigo = new javax.swing.JTextField();
         jLblNome = new javax.swing.JLabel();
         jTxtNome = new javax.swing.JTextField();
+<<<<<<< HEAD
         jTxtlApelido = new javax.swing.JLabel();
         jTxtApelido = new javax.swing.JTextField();
         jTxtCpf = new javax.swing.JLabel();
@@ -52,6 +67,15 @@ public class JDlgUsuario extends javax.swing.JDialog {
         jTxtData_nascimento = new javax.swing.JTextField();
         jPwfSenha = new javax.swing.JLabel();
         jChbAtivo = new javax.swing.JLabel();
+=======
+        jLblApelido = new javax.swing.JLabel();
+        jTxtApelido = new javax.swing.JTextField();
+        jLblCpf = new javax.swing.JLabel();
+        jLblData_nascimento = new javax.swing.JLabel();
+        jTxtData_nascimento = new javax.swing.JTextField();
+        jLblSenhas = new javax.swing.JLabel();
+        jLblAtivo = new javax.swing.JLabel();
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
         jCboAtivo = new javax.swing.JCheckBox();
         jBtnInclui = new javax.swing.JButton();
         jBtnExcluir = new javax.swing.JButton();
@@ -81,7 +105,11 @@ public class JDlgUsuario extends javax.swing.JDialog {
             }
         });
 
+<<<<<<< HEAD
         jTxtlApelido.setText("Apelido");
+=======
+        jLblApelido.setText("Apelido");
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
 
         jTxtApelido.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -89,9 +117,15 @@ public class JDlgUsuario extends javax.swing.JDialog {
             }
         });
 
+<<<<<<< HEAD
         jTxtCpf.setText("CPF");
 
         jFmtDataNascimento.setText("Data de Nascimento");
+=======
+        jLblCpf.setText("CPF");
+
+        jLblData_nascimento.setText("Data de Nascimento");
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
 
         jTxtData_nascimento.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -99,9 +133,15 @@ public class JDlgUsuario extends javax.swing.JDialog {
             }
         });
 
+<<<<<<< HEAD
         jPwfSenha.setText("Senha");
 
         jChbAtivo.setText("Ativo");
+=======
+        jLblSenhas.setText("Senha");
+
+        jLblAtivo.setText("Ativo");
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
 
         jCboAtivo.setText("sim");
 
@@ -175,25 +215,42 @@ public class JDlgUsuario extends javax.swing.JDialog {
                             .addComponent(jTxtNome, javax.swing.GroupLayout.PREFERRED_SIZE, 155, javax.swing.GroupLayout.PREFERRED_SIZE))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+<<<<<<< HEAD
                             .addComponent(jTxtlApelido)
                             .addComponent(jTxtCpf)
+=======
+                            .addComponent(jLblApelido)
+                            .addComponent(jLblCpf)
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                             .addComponent(jTxtApelido, javax.swing.GroupLayout.DEFAULT_SIZE, 181, Short.MAX_VALUE)
                             .addComponent(jFmtCpf)))
                     .addGroup(layout.createSequentialGroup()
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addComponent(jTxtData_nascimento, javax.swing.GroupLayout.PREFERRED_SIZE, 155, javax.swing.GroupLayout.PREFERRED_SIZE)
+<<<<<<< HEAD
                             .addComponent(jFmtDataNascimento)
                             .addGroup(layout.createSequentialGroup()
                                 .addGap(6, 6, 6)
                                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                                     .addComponent(jChbAtivo)
+=======
+                            .addComponent(jLblData_nascimento)
+                            .addGroup(layout.createSequentialGroup()
+                                .addGap(6, 6, 6)
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                    .addComponent(jLblAtivo)
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                                     .addComponent(jCboAtivo))))
                         .addGap(52, 52, 52)
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addComponent(jPwdSenha)
                             .addGroup(layout.createSequentialGroup()
                                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+<<<<<<< HEAD
                                     .addComponent(jPwfSenha)
+=======
+                                    .addComponent(jLblSenhas)
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                                     .addComponent(jCboNivel, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                                 .addGap(0, 0, Short.MAX_VALUE)))))
                 .addContainerGap())
@@ -231,6 +288,7 @@ public class JDlgUsuario extends javax.swing.JDialog {
                             .addComponent(jTxtNome, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(jFmtCpf, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
                     .addGroup(layout.createSequentialGroup()
+<<<<<<< HEAD
                         .addComponent(jTxtlApelido)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(jTxtApelido, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
@@ -240,16 +298,35 @@ public class JDlgUsuario extends javax.swing.JDialog {
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                     .addGroup(layout.createSequentialGroup()
                         .addComponent(jPwfSenha)
+=======
+                        .addComponent(jLblApelido)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(jTxtApelido, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(jLblCpf)))
+                .addGap(18, 18, 18)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                    .addGroup(layout.createSequentialGroup()
+                        .addComponent(jLblSenhas)
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(jPwdSenha, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                         .addComponent(jCboNivel, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                     .addGroup(layout.createSequentialGroup()
+<<<<<<< HEAD
                         .addComponent(jFmtDataNascimento)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(jTxtData_nascimento, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(18, 18, 18)
                         .addComponent(jChbAtivo)
+=======
+                        .addComponent(jLblData_nascimento)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(jTxtData_nascimento, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(jLblAtivo)
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(jCboAtivo)))
                 .addGap(18, 18, 18)
@@ -287,24 +364,32 @@ public class JDlgUsuario extends javax.swing.JDialog {
 
     private void jBtnIncluiActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnIncluiActionPerformed
         // TODO add your handling code here:
+<<<<<<< HEAD
         Util.habilitar(true, jTxtCodigo, jTxtApelido, jTxtNome, jTxtCpf, jFmtDataNascimento,
                 jPwfSenha, jChbAtivo, jBtnConfirmar, jBtnCancelar);
         Util.habilitar(false, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
         Util.Limpar(jTxtCodigo, jTxtApelido, jTxtNome, jTxtCpf, jFmtDataNascimento,
                 jPwfSenha, jChbAtivo);
+=======
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
         
     }//GEN-LAST:event_jBtnIncluiActionPerformed
 
     private void jBtnExcluirActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnExcluirActionPerformed
         // TODO add your handling code here:
+<<<<<<< HEAD
         Util.habilitar(true, jBtnConfirmar, jBtnCancelar);
         Util.habilitar(false, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
+=======
+        // TODO add your handling code here:
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
         
 
     }//GEN-LAST:event_jBtnExcluirActionPerformed
 
     private void jBtnAlterarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnAlterarActionPerformed
         // TODO add your handling code here:
+<<<<<<< HEAD
         Util.habilitar(true, jTxtCodigo, jTxtApelido, jTxtNome, jTxtCpf, jFmtDataNascimento,
                 jPwfSenha, jChbAtivo, jBtnConfirmar, jBtnCancelar);
         Util.habilitar(false, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
@@ -316,21 +401,34 @@ public class JDlgUsuario extends javax.swing.JDialog {
         Util.habilitar(true, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
         Util.Limpar(jTxtCodigo, jTxtApelido, jTxtNome, jTxtCpf, jFmtDataNascimento,
                 jPwfSenha, jChbAtivo);
+=======
+    }//GEN-LAST:event_jBtnAlterarActionPerformed
+
+    private void jBtnConfirmarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnConfirmarActionPerformed
+        
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
     }//GEN-LAST:event_jBtnConfirmarActionPerformed
 
     private void jBtnCancelarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnCancelarActionPerformed
         // TODO add your handling code here:
+<<<<<<< HEAD
         Util.habilitar(false, jTxtCodigo, jTxtApelido, jTxtNome, jTxtCpf, jFmtDataNascimento,
                 jPwfSenha, jChbAtivo, jBtnConfirmar, jBtnCancelar);
         Util.habilitar(true, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
         Util.Limpar(jTxtCodigo, jTxtApelido, jTxtNome, jTxtCpf, jFmtDataNascimento,
                 jPwfSenha, jChbAtivo);
+=======
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
         
     }//GEN-LAST:event_jBtnCancelarActionPerformed
 
     private void jBtnPesquisarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnPesquisarActionPerformed
         // TODO add your handling code here:
+<<<<<<< HEAD
        Util.mensagem("Não implementado");
+=======
+       
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
     }//GEN-LAST:event_jBtnPesquisarActionPerformed
 
     private void jCboNivelActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jCboNivelActionPerformed
@@ -341,10 +439,40 @@ public class JDlgUsuario extends javax.swing.JDialog {
      * @param args the command line arguments
      */
     public static void main(String args[]) {
+<<<<<<< HEAD
         java.awt.EventQueue.invokeLater(new Runnable() {
             public void run() {
                 JDlgUsuario dialog = new JDlgUsuario(new javax.swing.JFrame(), true);
                 dialog.setVisible(true);
+=======
+        /* Set the Nimbus look and feel */
+        //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
+        /* If Nimbus (introduced in Java SE 6) is not available, stay with the default look and feel.
+         * For details see http://download.oracle.com/javase/tutorial/uiswing/lookandfeel/plaf.html 
+         */
+        try {
+            for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
+                if ("Nimbus".equals(info.getName())) {
+                    javax.swing.UIManager.setLookAndFeel(info.getClassName());
+                    break;
+                }
+            }
+        } catch (ClassNotFoundException ex) {
+            java.util.logging.Logger.getLogger(jDlgClientes.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (InstantiationException ex) {
+            java.util.logging.Logger.getLogger(jDlgClientes.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (IllegalAccessException ex) {
+            java.util.logging.Logger.getLogger(jDlgClientes.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        } catch (javax.swing.UnsupportedLookAndFeelException ex) {
+            java.util.logging.Logger.getLogger(jDlgClientes.class.getName()).log(java.util.logging.Level.SEVERE, null, ex);
+        }
+        //</editor-fold>
+
+        /* Create and display the form */
+        java.awt.EventQueue.invokeLater(new Runnable() {
+            public void run() {
+                new jDlgClientes().setVisible(true);
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
             }
         });
     }
@@ -358,6 +486,7 @@ public class JDlgUsuario extends javax.swing.JDialog {
     private javax.swing.JButton jBtnPesquisar;
     private javax.swing.JCheckBox jCboAtivo;
     private javax.swing.JComboBox<String> jCboNivel;
+<<<<<<< HEAD
     private javax.swing.JLabel jChbAtivo;
     private javax.swing.JFormattedTextField jFmtCpf;
     private javax.swing.JLabel jFmtDataNascimento;
@@ -371,5 +500,20 @@ public class JDlgUsuario extends javax.swing.JDialog {
     private javax.swing.JTextField jTxtData_nascimento;
     private javax.swing.JTextField jTxtNome;
     private javax.swing.JLabel jTxtlApelido;
+=======
+    private javax.swing.JFormattedTextField jFmtCpf;
+    private javax.swing.JLabel jLblApelido;
+    private javax.swing.JLabel jLblAtivo;
+    private javax.swing.JLabel jLblCpf;
+    private javax.swing.JLabel jLblData_nascimento;
+    private javax.swing.JLabel jLblNome;
+    private javax.swing.JLabel jLblSenhas;
+    private javax.swing.JLabel jLblcodigo;
+    private javax.swing.JPasswordField jPwdSenha;
+    private javax.swing.JTextField jTxtApelido;
+    private javax.swing.JTextField jTxtCodigo;
+    private javax.swing.JTextField jTxtData_nascimento;
+    private javax.swing.JTextField jTxtNome;
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
     // End of variables declaration//GEN-END:variables
 }

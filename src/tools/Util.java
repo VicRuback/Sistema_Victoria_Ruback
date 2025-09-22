@@ -4,7 +4,10 @@
  */
 package tools;
 
+<<<<<<< HEAD
 import java.util.Date;
+=======
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
 import javax.swing.JComboBox;
 import javax.swing.JComponent;
 import javax.swing.JOptionPane;
@@ -41,6 +44,7 @@ public class Util {
         JOptionPane.showConfirmDialog(null, cad);
         return true;
     }
+<<<<<<< HEAD
      public static int strToInt(String num) {
         return Integer.valueOf(num); 
        
@@ -63,4 +67,6 @@ public class Util {
      public static String dateToStr(Date data) {
         return "";
     }
+=======
+>>>>>>> c6386f16cb6bfa13b2abb380234eaadfb6058d91
 }
