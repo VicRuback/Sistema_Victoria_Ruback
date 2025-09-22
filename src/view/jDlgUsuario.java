@@ -12,14 +12,14 @@ import tools.Util;
  *
  * @author admin
  */
-public class jDlgUsuario extends javax.swing.JDialog {
+public class JDlgUsuario extends javax.swing.JDialog {
 
     /**
      * Creates new form jDlgUsuario
      * @param parent
      * @param modal
      */
-    public jDlgUsuario(java.awt.Frame parent, boolean modal) {
+    public JDlgUsuario(java.awt.Frame parent, boolean modal) {
         super(parent, modal);
         initComponents();
         setLocationRelativeTo(null);
@@ -343,7 +343,7 @@ public class jDlgUsuario extends javax.swing.JDialog {
     public static void main(String args[]) {
         java.awt.EventQueue.invokeLater(new Runnable() {
             public void run() {
-                jDlgUsuario dialog = new jDlgUsuario(new javax.swing.JFrame(), true);
+                JDlgUsuario dialog = new JDlgUsuario(new javax.swing.JFrame(), true);
                 dialog.setVisible(true);
             }
         });

@@ -10,26 +10,26 @@ import tools.Util;
  *
  * @author admin
  */
-public class jDlgClientes extends javax.swing.JDialog {
+public class JDlgClientes extends javax.swing.JDialog {
 
     /**
      * Creates new form jDlgClientes
      * @param parent
      * @param modal
      */
-    public jDlgClientes(java.awt.Frame parent, boolean modal) {
+    public JDlgClientes(java.awt.Frame parent, boolean modal) {
         super(parent, modal);
         initComponents();
         setTitle("Cadastro do cliente");
         setLocationRelativeTo(null);
         Util.habilitar(true,jTxtCodigo, jTxtNome, 
-                jFmtCpf, jFmtDataDeNascimento,jChbAtivo,
+                jTxtCpf, jFmtData_nascimento,jChbAtivo,
                 jBtnConfirmar, jBtnCancelar);
         
 
     }
 
-     
+
     /**
      * This method is called from within the constructor to initialize the form.
      * WARNING: Do NOT modify this code. The content of this method is always
@@ -39,120 +39,36 @@ public class jDlgClientes extends javax.swing.JDialog {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        jLblCpf = new javax.swing.JLabel();
-        jLbldata_nascimento = new javax.swing.JLabel();
-        jLblSexo = new javax.swing.JLabel();
-        jTxtSexo = new javax.swing.JTextField();
-        jLblData_cadastro = new javax.swing.JLabel();
-        jLblCelular = new javax.swing.JLabel();
-        jLblRg = new javax.swing.JLabel();
-        jLblcodigo = new javax.swing.JLabel();
-        jLblAtivo = new javax.swing.JLabel();
-        jTxtCodigo = new javax.swing.JTextField();
-        jTxtCep = new javax.swing.JTextField();
-        jLblNome = new javax.swing.JLabel();
-        jTxtData_nascimento = new javax.swing.JTextField();
+        jLabel1 = new javax.swing.JLabel();
         jTxtNome = new javax.swing.JTextField();
-        jLblemail = new javax.swing.JLabel();
+        jFmtCpf = new javax.swing.JLabel();
+        jLabel3 = new javax.swing.JLabel();
+        jLabel4 = new javax.swing.JLabel();
+        jLabel5 = new javax.swing.JLabel();
+        jLabel6 = new javax.swing.JLabel();
+        jTxtCodigo = new javax.swing.JTextField();
+        jlabel3 = new javax.swing.JLabel();
+        jFmtData_nascimento = new javax.swing.JFormattedTextField();
+        jLabel8 = new javax.swing.JLabel();
+        jFmtData_cadastro = new javax.swing.JFormattedTextField();
+        jLabel9 = new javax.swing.JLabel();
+        jChoSexo = new javax.swing.JComboBox<>();
+        jLabel10 = new javax.swing.JLabel();
         jTxtEmail = new javax.swing.JTextField();
-        jLblTelefone = new javax.swing.JLabel();
-        jTxtTelefone = new javax.swing.JTextField();
-        jLblEndereco = new javax.swing.JLabel();
-        jTxtEndereco = new javax.swing.JTextField();
-        jTxtCpf = new javax.swing.JTextField();
-        jTxtEstado = new javax.swing.JTextField();
-        jBtnInclui = new javax.swing.JButton();
-        jTxtData_cadastro = new javax.swing.JTextField();
-        jBtnExcluir = new javax.swing.JButton();
-        jTxtRg = new javax.swing.JTextField();
+        jChbAtivo = new javax.swing.JCheckBox();
+        jBtnIncluir = new javax.swing.JButton();
         jBtnAlterar = new javax.swing.JButton();
-        jTxtCelular = new javax.swing.JTextField();
+        jBtnExcluir = new javax.swing.JButton();
         jBtnConfirmar = new javax.swing.JButton();
-        jCboAtivo = new javax.swing.JCheckBox();
         jBtnCancelar = new javax.swing.JButton();
         jBtnPesquisar = new javax.swing.JButton();
-        jLblCidade = new javax.swing.JLabel();
-        jTxtCidade = new javax.swing.JTextField();
-        jLblEstado = new javax.swing.JLabel();
-        jLblcep = new javax.swing.JLabel();
-        jFmtCpf = new javax.swing.JLabel();
-        jFmtDataDeNascimento = new javax.swing.JLabel();
-        jLblSexo1 = new javax.swing.JLabel();
-        jTxtSexo1 = new javax.swing.JTextField();
-        jLblData_cadastro1 = new javax.swing.JLabel();
-        jLblCelular1 = new javax.swing.JLabel();
-        jLblRg1 = new javax.swing.JLabel();
-        jLblcodigo1 = new javax.swing.JLabel();
-        jChbAtivo = new javax.swing.JLabel();
-        jTxtCodigo1 = new javax.swing.JTextField();
-        jTxtCep1 = new javax.swing.JTextField();
-        jLblNome1 = new javax.swing.JLabel();
-        jTxtData_nascimento1 = new javax.swing.JTextField();
-        jTxtNome1 = new javax.swing.JTextField();
-        jLblemail1 = new javax.swing.JLabel();
-        jTxtEmail1 = new javax.swing.JTextField();
-        jLblTelefone1 = new javax.swing.JLabel();
-        jTxtTelefone1 = new javax.swing.JTextField();
-        jLblEndereco1 = new javax.swing.JLabel();
-        jTxtEndereco1 = new javax.swing.JTextField();
-        jTxtCpf1 = new javax.swing.JTextField();
-        jTxtEstado1 = new javax.swing.JTextField();
-        jBtnInclui1 = new javax.swing.JButton();
-        jTxtData_cadastro1 = new javax.swing.JTextField();
-        jBtnExcluir1 = new javax.swing.JButton();
-        jTxtRg1 = new javax.swing.JTextField();
-        jBtnAlterar1 = new javax.swing.JButton();
-        jTxtCelular1 = new javax.swing.JTextField();
-        jBtnConfirmar1 = new javax.swing.JButton();
-        jCboAtivo1 = new javax.swing.JCheckBox();
-        jBtnCancelar1 = new javax.swing.JButton();
-        jBtnPesquisar1 = new javax.swing.JButton();
-        jLblCidade1 = new javax.swing.JLabel();
-        jTxtCidade1 = new javax.swing.JTextField();
-        jLblEstado1 = new javax.swing.JLabel();
-        jLblcep1 = new javax.swing.JLabel();
+        jTxtCpf = new javax.swing.JFormattedTextField();
+        jTxtCelular = new javax.swing.JFormattedTextField();
+        jTxtTelefone = new javax.swing.JFormattedTextField();
 
-        jLblCpf.setText("Cpf");
+        setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
 
-        jLbldata_nascimento.setText("Data de nascimento");
-
-        jLblSexo.setText("Sexo");
-
-        jTxtSexo.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtSexoActionPerformed(evt);
-            }
-        });
-
-        jLblData_cadastro.setText("Data de cadastro");
-
-        jLblCelular.setText("Celular");
-
-        jLblRg.setText("Rg");
-
-        jLblcodigo.setText("Código");
-
-        jLblAtivo.setText("Ativo");
-
-        jTxtCodigo.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtCodigoActionPerformed(evt);
-            }
-        });
-
-        jTxtCep.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtCepActionPerformed(evt);
-            }
-        });
-
-        jLblNome.setText("Nome");
-
-        jTxtData_nascimento.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtData_nascimentoActionPerformed(evt);
-            }
-        });
+        jLabel1.setText("Nome");
 
         jTxtNome.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -160,55 +76,76 @@ public class jDlgClientes extends javax.swing.JDialog {
             }
         });
 
-        jLblemail.setText("Email");
+        jFmtCpf.setText("CPF");
 
-        jTxtEmail.addActionListener(new java.awt.event.ActionListener() {
+        jLabel3.setText("Telefone");
+
+        jLabel4.setText("Celular");
+
+        jLabel5.setText("Codigo");
+
+        jTxtCodigo.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtEmailActionPerformed(evt);
+                jTxtCodigoActionPerformed(evt);
             }
         });
 
-        jLblTelefone.setText("Telefone");
+        jlabel3.setText("Data de Nascimento");
 
-        jTxtTelefone.addActionListener(new java.awt.event.ActionListener() {
+        try {
+            jFmtData_nascimento.setFormatterFactory(new javax.swing.text.DefaultFormatterFactory(new javax.swing.text.MaskFormatter("##/##/####")));
+        } catch (java.text.ParseException ex) {
+            ex.printStackTrace();
+        }
+        jFmtData_nascimento.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtTelefoneActionPerformed(evt);
+                jFmtData_nascimentoActionPerformed(evt);
             }
         });
 
-        jLblEndereco.setText("Endereço");
+        jLabel8.setText("Data do Cadastro ");
 
-        jTxtEndereco.addActionListener(new java.awt.event.ActionListener() {
+        jFmtData_cadastro.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtEnderecoActionPerformed(evt);
+                jFmtData_cadastroActionPerformed(evt);
             }
         });
 
-        jTxtCpf.addActionListener(new java.awt.event.ActionListener() {
+        jLabel9.setText("Sexo");
+
+        jChoSexo.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Masculino", "Feminino", "Outro" }));
+        jChoSexo.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtCpfActionPerformed(evt);
+                jChoSexoActionPerformed(evt);
             }
         });
 
-        jTxtEstado.addActionListener(new java.awt.event.ActionListener() {
+        jLabel10.setText("Email");
+
+        jChbAtivo.setText("Ativo");
+        jChbAtivo.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtEstadoActionPerformed(evt);
+                jChbAtivoActionPerformed(evt);
             }
         });
 
-        jBtnInclui.setText("Incluir");
-        jBtnInclui.addActionListener(new java.awt.event.ActionListener() {
+        jBtnIncluir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/incluir.png"))); // NOI18N
+        jBtnIncluir.setText("Incluir");
+        jBtnIncluir.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jBtnIncluiActionPerformed(evt);
+                jBtnIncluirActionPerformed(evt);
             }
         });
 
-        jTxtData_cadastro.addActionListener(new java.awt.event.ActionListener() {
+        jBtnAlterar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/alterar.png"))); // NOI18N
+        jBtnAlterar.setText("Alterar");
+        jBtnAlterar.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtData_cadastroActionPerformed(evt);
+                jBtnAlterarActionPerformed(evt);
             }
         });
 
+        jBtnExcluir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/Excluir.png"))); // NOI18N
         jBtnExcluir.setText("Excluir");
         jBtnExcluir.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -216,16 +153,27 @@ public class jDlgClientes extends javax.swing.JDialog {
             }
         });
 
-        jTxtRg.addActionListener(new java.awt.event.ActionListener() {
+        jBtnConfirmar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/ok.png"))); // NOI18N
+        jBtnConfirmar.setText("Confirmar");
+        jBtnConfirmar.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtRgActionPerformed(evt);
+                jBtnConfirmarActionPerformed(evt);
             }
         });
 
-        jBtnAlterar.setText("Alterar");
-        jBtnAlterar.addActionListener(new java.awt.event.ActionListener() {
+        jBtnCancelar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/cancelar.png"))); // NOI18N
+        jBtnCancelar.setText("Cancelar");
+        jBtnCancelar.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jBtnAlterarActionPerformed(evt);
+                jBtnCancelarActionPerformed(evt);
+            }
+        });
+
+        jBtnPesquisar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/pesquisar.png"))); // NOI18N
+        jBtnPesquisar.setText("Pesquisar");
+        jBtnPesquisar.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jBtnPesquisarActionPerformed(evt);
             }
         });
 
@@ -235,636 +183,238 @@ public class jDlgClientes extends javax.swing.JDialog {
             }
         });
 
-        jBtnConfirmar.setText("Confirmar");
-        jBtnConfirmar.addActionListener(new java.awt.event.ActionListener() {
+        jTxtTelefone.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jBtnConfirmarActionPerformed(evt);
+                jTxtTelefoneActionPerformed(evt);
             }
         });
-
-        jCboAtivo.setText("sim");
-        jCboAtivo.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jCboAtivoActionPerformed(evt);
-            }
-        });
-
-        jBtnCancelar.setText("Cancelar");
-        jBtnCancelar.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jBtnCancelarActionPerformed(evt);
-            }
-        });
-
-        jBtnPesquisar.setText("Pesquisar");
-        jBtnPesquisar.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jBtnPesquisarActionPerformed(evt);
-            }
-        });
-
-        jLblCidade.setText("Cidade");
-
-        jTxtCidade.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtCidadeActionPerformed(evt);
-            }
-        });
-
-        jLblEstado.setText("Estado");
-
-        jLblcep.setText("Cep");
-
-        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-
-        jFmtCpf.setText("Cpf");
-
-        jFmtDataDeNascimento.setText("Data de nascimento");
-
-        jLblSexo1.setText("Sexo");
-
-        jTxtSexo1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtSexo1ActionPerformed(evt);
-            }
-        });
-
-        jLblData_cadastro1.setText("Data de cadastro");
-
-        jLblCelular1.setText("Celular");
-
-        jLblRg1.setText("Rg");
-
-        jLblcodigo1.setText("Código");
-
-        jChbAtivo.setText("Ativo");
-
-        jTxtCodigo1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtCodigo1ActionPerformed(evt);
-            }
-        });
-
-        jTxtCep1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtCep1ActionPerformed(evt);
-            }
-        });
-
-        jLblNome1.setText("Nome");
-
-        jTxtData_nascimento1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtData_nascimento1ActionPerformed(evt);
-            }
-        });
-
-        jTxtNome1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtNome1ActionPerformed(evt);
-            }
-        });
-
-        jLblemail1.setText("Email");
-
-        jTxtEmail1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtEmail1ActionPerformed(evt);
-            }
-        });
-
-        jLblTelefone1.setText("Telefone");
-
-        jTxtTelefone1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtTelefone1ActionPerformed(evt);
-            }
-        });
-
-        jLblEndereco1.setText("Endereço");
-
-        jTxtEndereco1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtEndereco1ActionPerformed(evt);
-            }
-        });
-
-        jTxtCpf1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtCpf1ActionPerformed(evt);
-            }
-        });
-
-        jTxtEstado1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtEstado1ActionPerformed(evt);
-            }
-        });
-
-        jBtnInclui1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/incluir.png"))); // NOI18N
-        jBtnInclui1.setText("Incluir");
-        jBtnInclui1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jBtnInclui1ActionPerformed(evt);
-            }
-        });
-
-        jTxtData_cadastro1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtData_cadastro1ActionPerformed(evt);
-            }
-        });
-
-        jBtnExcluir1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/Excluir.png"))); // NOI18N
-        jBtnExcluir1.setText("Excluir");
-        jBtnExcluir1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jBtnExcluir1ActionPerformed(evt);
-            }
-        });
-
-        jTxtRg1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtRg1ActionPerformed(evt);
-            }
-        });
-
-        jBtnAlterar1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/alterar.png"))); // NOI18N
-        jBtnAlterar1.setText("Alterar");
-        jBtnAlterar1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jBtnAlterar1ActionPerformed(evt);
-            }
-        });
-
-        jTxtCelular1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtCelular1ActionPerformed(evt);
-            }
-        });
-
-        jBtnConfirmar1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/ok.png"))); // NOI18N
-        jBtnConfirmar1.setText("Confirmar");
-        jBtnConfirmar1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jBtnConfirmar1ActionPerformed(evt);
-            }
-        });
-
-        jCboAtivo1.setText("sim");
-        jCboAtivo1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jCboAtivo1ActionPerformed(evt);
-            }
-        });
-
-        jBtnCancelar1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/cancelar.png"))); // NOI18N
-        jBtnCancelar1.setText("Cancelar");
-        jBtnCancelar1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jBtnCancelar1ActionPerformed(evt);
-            }
-        });
-
-        jBtnPesquisar1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/img/pesquisar.png"))); // NOI18N
-        jBtnPesquisar1.setText("Pesquisar");
-        jBtnPesquisar1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jBtnPesquisar1ActionPerformed(evt);
-            }
-        });
-
-        jLblCidade1.setText("Cidade");
-
-        jTxtCidade1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTxtCidade1ActionPerformed(evt);
-            }
-        });
-
-        jLblEstado1.setText("Estado");
-
-        jLblcep1.setText("Cep");
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel10)
+                .addGap(0, 0, Short.MAX_VALUE))
+            .addGroup(layout.createSequentialGroup()
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(layout.createSequentialGroup()
-                        .addContainerGap()
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(layout.createSequentialGroup()
-                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
-                                        .addComponent(jTxtEndereco1, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, 166, Short.MAX_VALUE)
-                                        .addComponent(jTxtTelefone1, javax.swing.GroupLayout.Alignment.LEADING)
-                                        .addComponent(jTxtEmail1, javax.swing.GroupLayout.Alignment.LEADING)
-                                        .addComponent(jTxtCodigo1, javax.swing.GroupLayout.Alignment.LEADING))
-                                    .addComponent(jLblNome1, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addComponent(jLblemail1, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addComponent(jLblTelefone1, javax.swing.GroupLayout.PREFERRED_SIZE, 56, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addComponent(jTxtNome1, javax.swing.GroupLayout.PREFERRED_SIZE, 166, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                .addGap(24, 24, 24)
-                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addComponent(jTxtCidade1)
-                                    .addGroup(layout.createSequentialGroup()
-                                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                            .addComponent(jLblcep1)
-                                            .addComponent(jLblEstado1)
-                                            .addComponent(jFmtDataDeNascimento))
-                                        .addGap(0, 0, Short.MAX_VALUE))
-                                    .addComponent(jTxtCep1)
-                                    .addComponent(jTxtData_nascimento1)
-                                    .addComponent(jTxtCpf1)
-                                    .addComponent(jTxtEstado1)))
-                            .addGroup(layout.createSequentialGroup()
-                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addComponent(jLblcodigo1)
-                                    .addComponent(jLblEndereco1))
-                                .addGap(136, 136, 136)
-                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addComponent(jLblCidade1)
-                                    .addComponent(jFmtCpf, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                .addGap(0, 0, Short.MAX_VALUE)))
-                        .addGap(18, 18, 18)
-                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(jTxtSexo1)
-                            .addComponent(jTxtData_cadastro1)
-                            .addComponent(jTxtRg1)
-                            .addComponent(jTxtCelular1)
-                            .addGroup(layout.createSequentialGroup()
-                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                                    .addComponent(jLblSexo1)
-                                    .addComponent(jLblData_cadastro1)
-                                    .addComponent(jLblRg1)
-                                    .addComponent(jChbAtivo)
-                                    .addComponent(jLblCelular1, javax.swing.GroupLayout.PREFERRED_SIZE, 47, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                .addGap(0, 0, Short.MAX_VALUE))
-                            .addGroup(layout.createSequentialGroup()
-                                .addComponent(jCboAtivo1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                .addGap(141, 141, 141))))
+                            .addComponent(jFmtCpf)
+                            .addComponent(jLabel4)
+                            .addComponent(jLabel3))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(jLabel6, javax.swing.GroupLayout.PREFERRED_SIZE, 108, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(170, 170, 170))
+                    .addComponent(jTxtEmail)
+                    .addComponent(jTxtNome)
+                    .addComponent(jTxtCodigo, javax.swing.GroupLayout.Alignment.TRAILING)
                     .addGroup(layout.createSequentialGroup()
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addGroup(layout.createSequentialGroup()
-                                .addGap(123, 123, 123)
-                                .addComponent(jBtnInclui1)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addComponent(jBtnExcluir1, javax.swing.GroupLayout.PREFERRED_SIZE, 99, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addComponent(jBtnAlterar1))
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                                    .addComponent(jTxtCpf)
+                                    .addComponent(jTxtCelular)
+                                    .addComponent(jTxtTelefone, javax.swing.GroupLayout.DEFAULT_SIZE, 252, Short.MAX_VALUE))
+                                .addGap(18, 18, 18)
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                    .addComponent(jLabel8)
+                                    .addComponent(jlabel3)
+                                    .addGroup(layout.createSequentialGroup()
+                                        .addGap(8, 8, 8)
+                                        .addComponent(jLabel9))
+                                    .addGroup(layout.createSequentialGroup()
+                                        .addComponent(jChoSexo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                        .addGap(61, 61, 61)
+                                        .addComponent(jChbAtivo))
+                                    .addComponent(jFmtData_cadastro, javax.swing.GroupLayout.PREFERRED_SIZE, 243, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addComponent(jFmtData_nascimento, javax.swing.GroupLayout.PREFERRED_SIZE, 243, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                            .addComponent(jLabel1)
+                            .addComponent(jLabel5)
                             .addGroup(layout.createSequentialGroup()
-                                .addGap(94, 94, 94)
-                                .addComponent(jBtnConfirmar1)
+                                .addComponent(jBtnIncluir, javax.swing.GroupLayout.PREFERRED_SIZE, 109, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addComponent(jBtnCancelar1, javax.swing.GroupLayout.PREFERRED_SIZE, 99, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(jBtnCancelar, javax.swing.GroupLayout.PREFERRED_SIZE, 109, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addComponent(jBtnPesquisar1)))
+                                .addComponent(jBtnPesquisar, javax.swing.GroupLayout.PREFERRED_SIZE, 116, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                .addComponent(jBtnConfirmar, javax.swing.GroupLayout.PREFERRED_SIZE, 122, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                .addComponent(jBtnAlterar)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                .addComponent(jBtnExcluir)))
                         .addGap(0, 0, Short.MAX_VALUE)))
-                .addContainerGap())
+                .addGap(149, 149, 149))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addContainerGap()
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLblcodigo1)
-                    .addComponent(jLblCidade1)
-                    .addComponent(jLblSexo1))
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addComponent(jLabel5)
+                    .addComponent(jLabel6))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jTxtCodigo1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jTxtCidade1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jTxtSexo1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addComponent(jTxtCodigo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLblNome1)
-                    .addComponent(jLblEstado1)
-                    .addComponent(jLblData_cadastro1))
+                .addComponent(jLabel1)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jTxtNome1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jTxtEstado1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jTxtData_cadastro1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addComponent(jTxtNome, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(12, 12, 12)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jFmtCpf)
+                    .addComponent(jlabel3))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jFmtData_nascimento, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jTxtCpf, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(18, 18, 18)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLblemail1)
-                    .addComponent(jLblcep1)
-                    .addComponent(jLblCelular1))
+                    .addComponent(jLabel4)
+                    .addComponent(jLabel8))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jTxtEmail1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jTxtCep1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jTxtCelular1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLblTelefone1)
-                    .addComponent(jFmtDataDeNascimento)
-                    .addComponent(jLblRg1))
+                    .addComponent(jFmtData_cadastro, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jTxtCelular, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jTxtTelefone1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jTxtData_nascimento1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jTxtRg1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLblEndereco1)
-                    .addComponent(jFmtCpf)
-                    .addComponent(jChbAtivo))
+                    .addComponent(jLabel3)
+                    .addComponent(jLabel9))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jTxtEndereco1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jTxtCpf1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jCboAtivo1))
-                .addGap(32, 32, 32)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jBtnInclui1)
-                    .addComponent(jBtnExcluir1)
-                    .addComponent(jBtnAlterar1))
+                    .addComponent(jChoSexo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jChbAtivo)
+                    .addComponent(jTxtTelefone, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(jLabel10)
+                .addGap(14, 14, 14)
+                .addComponent(jTxtEmail, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(18, 18, 18)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(jBtnConfirmar1, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 0, Short.MAX_VALUE)
+                    .addComponent(jBtnIncluir)
                     .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(jBtnCancelar1)
-                        .addComponent(jBtnPesquisar1)))
-                .addGap(14, 14, 14))
+                        .addComponent(jBtnPesquisar)
+                        .addComponent(jBtnConfirmar)
+                        .addComponent(jBtnCancelar)
+                        .addComponent(jBtnAlterar)
+                        .addComponent(jBtnExcluir)))
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jTxtSexoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtSexoActionPerformed
+    private void jTxtNomeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtNomeActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtSexoActionPerformed
+    }//GEN-LAST:event_jTxtNomeActionPerformed
 
     private void jTxtCodigoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtCodigoActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_jTxtCodigoActionPerformed
 
-    private void jTxtCepActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtCepActionPerformed
+    private void jFmtData_cadastroActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jFmtData_cadastroActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtCepActionPerformed
+    }//GEN-LAST:event_jFmtData_cadastroActionPerformed
 
-    private void jTxtData_nascimentoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtData_nascimentoActionPerformed
+    private void jChbAtivoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jChbAtivoActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtData_nascimentoActionPerformed
+    }//GEN-LAST:event_jChbAtivoActionPerformed
 
-    private void jTxtNomeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtNomeActionPerformed
+    private void jChoSexoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jChoSexoActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtNomeActionPerformed
+    }//GEN-LAST:event_jChoSexoActionPerformed
 
-    private void jTxtEmailActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtEmailActionPerformed
+    private void jBtnIncluirActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnIncluirActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtEmailActionPerformed
+        Util.habilitar(true, jTxtCodigo, jTxtNome, jTxtCpf, jFmtData_nascimento,
+                jChbAtivo, jBtnConfirmar, jBtnCancelar);
+        Util.habilitar(false, jBtnIncluir, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
+        Util.Limpar(jTxtCodigo, jTxtNome, jTxtCpf, jFmtData_nascimento, jChbAtivo);
+    }//GEN-LAST:event_jBtnIncluirActionPerformed
 
-    private void jTxtTelefoneActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtTelefoneActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtTelefoneActionPerformed
-
-    private void jTxtEnderecoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtEnderecoActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtEnderecoActionPerformed
-
-    private void jTxtCpfActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtCpfActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtCpfActionPerformed
-
-    private void jTxtEstadoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtEstadoActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtEstadoActionPerformed
-
-    private void jBtnIncluiActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnIncluiActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jBtnIncluiActionPerformed
-
-    private void jTxtData_cadastroActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtData_cadastroActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtData_cadastroActionPerformed
+    private void jBtnAlterarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnAlterarActionPerformed
+       Util.habilitar(true, jTxtCodigo, jTxtNome, jTxtCpf, jFmtData_nascimento,
+                jChbAtivo, jBtnConfirmar, jBtnCancelar);
+        Util.habilitar(false, jBtnIncluir, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
+    
+    }//GEN-LAST:event_jBtnAlterarActionPerformed
 
     private void jBtnExcluirActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnExcluirActionPerformed
         // TODO add your handling code here:
+        Util.habilitar(true, jBtnConfirmar, jBtnCancelar);
+        Util.habilitar(false, jBtnIncluir, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
     }//GEN-LAST:event_jBtnExcluirActionPerformed
 
-    private void jTxtRgActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtRgActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtRgActionPerformed
+    private void jBtnConfirmarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnConfirmarActionPerformed
+        Util.habilitar(false, jTxtCodigo, jTxtNome, jTxtCpf, jFmtData_nascimento,
+                jChbAtivo, jBtnConfirmar, jBtnCancelar);
+        Util.habilitar(true, jBtnIncluir, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
+        Util.Limpar(jTxtCodigo, jTxtNome, jTxtCpf, jFmtData_nascimento, jChbAtivo);
+    }//GEN-LAST:event_jBtnConfirmarActionPerformed
 
-    private void jBtnAlterarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnAlterarActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jBtnAlterarActionPerformed
+    private void jBtnCancelarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnCancelarActionPerformed
+       Util.habilitar(false, jTxtCodigo, jTxtNome, jTxtCpf, jFmtData_nascimento,
+                jChbAtivo, jBtnConfirmar, jBtnCancelar);
+        Util.habilitar(true, jBtnIncluir, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
+        Util.Limpar(jTxtCodigo, jTxtNome, jTxtCpf, jFmtData_nascimento, jChbAtivo);
+    }//GEN-LAST:event_jBtnCancelarActionPerformed
+
+    private void jBtnPesquisarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnPesquisarActionPerformed
+        Util.mensagem("Não implementado");
+    }//GEN-LAST:event_jBtnPesquisarActionPerformed
 
     private void jTxtCelularActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtCelularActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_jTxtCelularActionPerformed
 
-    private void jBtnConfirmarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnConfirmarActionPerformed
+    private void jTxtTelefoneActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtTelefoneActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jBtnConfirmarActionPerformed
+    }//GEN-LAST:event_jTxtTelefoneActionPerformed
 
-    private void jCboAtivoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jCboAtivoActionPerformed
+    private void jFmtData_nascimentoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jFmtData_nascimentoActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jCboAtivoActionPerformed
+    }//GEN-LAST:event_jFmtData_nascimentoActionPerformed
 
-    private void jBtnCancelarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnCancelarActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jBtnCancelarActionPerformed
-
-    private void jBtnPesquisarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnPesquisarActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jBtnPesquisarActionPerformed
-
-    private void jTxtCidadeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtCidadeActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtCidadeActionPerformed
-
-    private void jTxtSexo1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtSexo1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtSexo1ActionPerformed
-
-    private void jTxtCodigo1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtCodigo1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtCodigo1ActionPerformed
-
-    private void jTxtCep1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtCep1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtCep1ActionPerformed
-
-    private void jTxtData_nascimento1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtData_nascimento1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtData_nascimento1ActionPerformed
-
-    private void jTxtNome1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtNome1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtNome1ActionPerformed
-
-    private void jTxtEmail1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtEmail1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtEmail1ActionPerformed
-
-    private void jTxtTelefone1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtTelefone1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtTelefone1ActionPerformed
-
-    private void jTxtEndereco1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtEndereco1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtEndereco1ActionPerformed
-
-    private void jTxtCpf1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtCpf1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtCpf1ActionPerformed
-
-    private void jTxtEstado1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtEstado1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtEstado1ActionPerformed
-
-    private void jBtnInclui1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnInclui1ActionPerformed
-        // TODO add your handling code here:
-         Util.habilitar(true, jTxtCodigo, jTxtNome, jTxtCpf, jFmtDataDeNascimento,
-                jChbAtivo, jBtnConfirmar, jBtnCancelar);
-        Util.habilitar(false, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
-        Util.Limpar(jTxtCodigo, jTxtNome, jTxtCpf, jFmtDataDeNascimento, jChbAtivo);
-    }//GEN-LAST:event_jBtnInclui1ActionPerformed
-
-    private void jTxtData_cadastro1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtData_cadastro1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtData_cadastro1ActionPerformed
-
-    private void jBtnExcluir1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnExcluir1ActionPerformed
-        // TODO add your handling code here:
-        Util.habilitar(true, jBtnConfirmar, jBtnCancelar);
-        Util.habilitar(false, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
-    }//GEN-LAST:event_jBtnExcluir1ActionPerformed
-
-    private void jTxtRg1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtRg1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtRg1ActionPerformed
-
-    private void jBtnAlterar1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnAlterar1ActionPerformed
-        // TODO add your handling code here:
-         Util.habilitar(true, jTxtCodigo, jTxtNome, jTxtCpf, jFmtDataDeNascimento,
-                jChbAtivo, jBtnConfirmar, jBtnCancelar);
-        Util.habilitar(false, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
-    
-    }//GEN-LAST:event_jBtnAlterar1ActionPerformed
-
-    private void jTxtCelular1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtCelular1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtCelular1ActionPerformed
-
-    private void jBtnConfirmar1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnConfirmar1ActionPerformed
-        // TODO add your handling code here:
-        Util.habilitar(false, jTxtCodigo, jTxtNome, jTxtCpf, jFmtDataDeNascimento,
-                jChbAtivo, jBtnConfirmar, jBtnCancelar);
-        Util.habilitar(true, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
-        Util.Limpar(jTxtCodigo, jTxtNome, jTxtCpf, jFmtDataDeNascimento, jChbAtivo);
-    }//GEN-LAST:event_jBtnConfirmar1ActionPerformed
-
-    private void jCboAtivo1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jCboAtivo1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jCboAtivo1ActionPerformed
-
-    private void jBtnCancelar1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnCancelar1ActionPerformed
-        // TODO add your handling code here:
-         Util.habilitar(false, jTxtCodigo, jTxtNome, jTxtCpf, jFmtDataDeNascimento,
-                jChbAtivo, jBtnConfirmar, jBtnCancelar);
-        Util.habilitar(true, jBtnInclui, jBtnAlterar, jBtnExcluir, jBtnPesquisar);
-        Util.Limpar(jTxtCodigo, jTxtNome, jTxtCpf, jFmtDataDeNascimento, jChbAtivo);
-    }//GEN-LAST:event_jBtnCancelar1ActionPerformed
-
-    private void jBtnPesquisar1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jBtnPesquisar1ActionPerformed
-        // TODO add your handling code here:
-        Util.mensagem("Não implementado");
-    }//GEN-LAST:event_jBtnPesquisar1ActionPerformed
-
-    private void jTxtCidade1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtCidade1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jTxtCidade1ActionPerformed
-
-    /**
+   /**
      * @param args the command line arguments
      */
    public static void main(String args[]) {
     java.awt.EventQueue.invokeLater(new Runnable() {
         public void run() {
-            jDlgClientes dialog = new jDlgClientes(new javax.swing.JFrame(), true);
+            JDlgClientes dialog = new JDlgClientes(new javax.swing.JFrame(), true);
             dialog.setVisible(true);
         }
     });
 }
 
+    
+
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton jBtnAlterar;
-    private javax.swing.JButton jBtnAlterar1;
     private javax.swing.JButton jBtnCancelar;
-    private javax.swing.JButton jBtnCancelar1;
     private javax.swing.JButton jBtnConfirmar;
-    private javax.swing.JButton jBtnConfirmar1;
     private javax.swing.JButton jBtnExcluir;
-    private javax.swing.JButton jBtnExcluir1;
-    private javax.swing.JButton jBtnInclui;
-    private javax.swing.JButton jBtnInclui1;
+    private javax.swing.JButton jBtnIncluir;
     private javax.swing.JButton jBtnPesquisar;
-    private javax.swing.JButton jBtnPesquisar1;
-    private javax.swing.JCheckBox jCboAtivo;
-    private javax.swing.JCheckBox jCboAtivo1;
-    private javax.swing.JLabel jChbAtivo;
+    private javax.swing.JCheckBox jChbAtivo;
+    private javax.swing.JComboBox<String> jChoSexo;
     private javax.swing.JLabel jFmtCpf;
-    private javax.swing.JLabel jFmtDataDeNascimento;
-    private javax.swing.JLabel jLblAtivo;
-    private javax.swing.JLabel jLblCelular;
-    private javax.swing.JLabel jLblCelular1;
-    private javax.swing.JLabel jLblCidade;
-    private javax.swing.JLabel jLblCidade1;
-    private javax.swing.JLabel jLblCpf;
-    private javax.swing.JLabel jLblData_cadastro;
-    private javax.swing.JLabel jLblData_cadastro1;
-    private javax.swing.JLabel jLblEndereco;
-    private javax.swing.JLabel jLblEndereco1;
-    private javax.swing.JLabel jLblEstado;
-    private javax.swing.JLabel jLblEstado1;
-    private javax.swing.JLabel jLblNome;
-    private javax.swing.JLabel jLblNome1;
-    private javax.swing.JLabel jLblRg;
-    private javax.swing.JLabel jLblRg1;
-    private javax.swing.JLabel jLblSexo;
-    private javax.swing.JLabel jLblSexo1;
-    private javax.swing.JLabel jLblTelefone;
-    private javax.swing.JLabel jLblTelefone1;
-    private javax.swing.JLabel jLblcep;
-    private javax.swing.JLabel jLblcep1;
-    private javax.swing.JLabel jLblcodigo;
-    private javax.swing.JLabel jLblcodigo1;
-    private javax.swing.JLabel jLbldata_nascimento;
-    private javax.swing.JLabel jLblemail;
-    private javax.swing.JLabel jLblemail1;
-    private javax.swing.JTextField jTxtCelular;
-    private javax.swing.JTextField jTxtCelular1;
-    private javax.swing.JTextField jTxtCep;
-    private javax.swing.JTextField jTxtCep1;
-    private javax.swing.JTextField jTxtCidade;
-    private javax.swing.JTextField jTxtCidade1;
+    private javax.swing.JFormattedTextField jFmtData_cadastro;
+    private javax.swing.JFormattedTextField jFmtData_nascimento;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLabel10;
+    private javax.swing.JLabel jLabel3;
+    private javax.swing.JLabel jLabel4;
+    private javax.swing.JLabel jLabel5;
+    private javax.swing.JLabel jLabel6;
+    private javax.swing.JLabel jLabel8;
+    private javax.swing.JLabel jLabel9;
+    private javax.swing.JFormattedTextField jTxtCelular;
     private javax.swing.JTextField jTxtCodigo;
-    private javax.swing.JTextField jTxtCodigo1;
-    private javax.swing.JTextField jTxtCpf;
-    private javax.swing.JTextField jTxtCpf1;
-    private javax.swing.JTextField jTxtData_cadastro;
-    private javax.swing.JTextField jTxtData_cadastro1;
-    private javax.swing.JTextField jTxtData_nascimento;
-    private javax.swing.JTextField jTxtData_nascimento1;
+    private javax.swing.JFormattedTextField jTxtCpf;
     private javax.swing.JTextField jTxtEmail;
-    private javax.swing.JTextField jTxtEmail1;
-    private javax.swing.JTextField jTxtEndereco;
-    private javax.swing.JTextField jTxtEndereco1;
-    private javax.swing.JTextField jTxtEstado;
-    private javax.swing.JTextField jTxtEstado1;
     private javax.swing.JTextField jTxtNome;
-    private javax.swing.JTextField jTxtNome1;
-    private javax.swing.JTextField jTxtRg;
-    private javax.swing.JTextField jTxtRg1;
-    private javax.swing.JTextField jTxtSexo;
-    private javax.swing.JTextField jTxtSexo1;
-    private javax.swing.JTextField jTxtTelefone;
-    private javax.swing.JTextField jTxtTelefone1;
+    private javax.swing.JFormattedTextField jTxtTelefone;
+    private javax.swing.JLabel jlabel3;
     // End of variables declaration//GEN-END:variables
 }

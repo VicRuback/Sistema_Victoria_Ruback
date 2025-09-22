@@ -9,16 +9,16 @@ import tools.Util;
 
 /**
  *
- * @author 
+ * @author admin
  */
-public class jDlgVendedores extends javax.swing.JDialog {
+public class JDlgVendedores extends javax.swing.JDialog {
 
     /**
      * Creates new form jDlgVendedores
      * @param parent
      * @param modal
      */
-     public jDlgVendedores(java.awt.Frame parent, boolean modal) {
+     public JDlgVendedores(java.awt.Frame parent, boolean modal) {
         super(parent, modal);
         initComponents();
         setLocationRelativeTo(null);
@@ -366,7 +366,7 @@ public class jDlgVendedores extends javax.swing.JDialog {
     public static void main(String args[]) {
         java.awt.EventQueue.invokeLater(new Runnable() {
             public void run() {
-                jDlgVendedores dialog = new jDlgVendedores(new javax.swing.JFrame(), true);
+                JDlgVendedores dialog = new JDlgVendedores(new javax.swing.JFrame(), true);
                 dialog.setVisible(true);
             }
         });
